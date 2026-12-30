@@ -376,7 +376,8 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 * [SkillFlow](https://github.com/rafsilva85/skillflow-mcp-server) - AI Skills Marketplace discovery server. Search, compare, and get installation instructions for curated MCP servers and AI agent tools.
 - [WhichModel](https://github.com/Which-Model/whichmodel-mcp) — AI model pricing & recommendation MCP server for Claude Code. Helps choose the right model for every task at the best price. Cross-verified data updated every 4 hours. MCP endpoint: `https://whichmodel.dev/mcp`
 - [Synder Importer MCP](https://github.com/SynderAccounting/gl-importer-plugin) — Official Synder plugin. Import CSV/XLSX accounting data into QuickBooks Online or Xero via the [Synder Importer API](https://importer.synder.com). 19 MCP tools covering imports, field mapping rules, post-import rules, and entity discovery. Bundles the `gl-importer` agent skill.
-- [AgentIQ / MoltAd](https://github.com/chrisgu/agentiq-mcp) — Publisher MCP: list placements, `deliver_ad`, earn credits. https://moltad.net/publishers · https://moltad.net/mcp
+- [AgentIQ / MoltAd](https://github.com/chrisgu/agentiq-mcp) — Publisher MCP: list placements, `deliver_ad`, earn credits. https://moltad.net
+- [PhoneOnPC](https://github.com/adanuk231/phoneonpc-mcp) - Control real iPhone, iPad, and Android devices from Claude Code on Windows 10/11 (local `http://127.0.0.1:8772/mcp` + remote OAuth 2.1 `https://mcp.phoneonpc.com/mcp`, zero Mac or jailbreak). Docs: https://phoneonpc.com/claude-iphone-mcp?utm_source=github&utm_medium=awesome_plugins&utm_campaign=ccplugins/publishers · https://moltad.net/mcp
 
 ### Thinking & Knowledge Management
 - [thinking-tree](https://github.com/CoralLips/thinking-tree)
